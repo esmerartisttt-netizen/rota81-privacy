@@ -14,73 +14,97 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 </head>
 <body><main><section>
 <h1>ROTA 81 – Gizlilik Politikası</h1>
-<p class="muted"><strong>Son Güncelleme:</strong> 23 Ekim 2026</p>
+<p class="muted"><strong>Son Güncelleme:</strong> 5 Aralık 2026</p>
 
-<p>ROTA 81, Türkiye’deki illeri, ilçeleri, gezilecek yerleri ve seyahat noktalarını keşfetmeye, favori yerleri kaydetmeye, gezi rotaları oluşturmaya ve harita üzerinden yol tarifi almaya yardımcı olan bir seyahat rehberi uygulamasıdır.</p>
+<p>ROTA 81, Türkiye’deki illeri, ilçeleri, gezilecek yerleri ve seyahat noktalarını keşfetmeye, favori yerleri kaydetmeye, gezi rotaları oluşturmaya, yakındaki yerleri bulmaya ve harita üzerinden yol tarifi almaya yardımcı olan bir seyahat rehberi uygulamasıdır.</p>
 
 <p>Bu Gizlilik Politikası, ROTA 81 uygulamasının hangi bilgilere erişebileceğini ve bu bilgilerin hangi amaçlarla kullanılabileceğini açıklamaktadır.</p>
 
 <h2>1. Konum Bilgisi</h2>
-<p>ROTA 81, kullanıcının açık izni doğrultusunda cihazın konum bilgisine erişebilir.</p>
+<p>ROTA 81, kullanıcının açık izni doğrultusunda cihazın konum bilgisine erişebilir. Konum bilgisi şu amaçlarla kullanılır:</p>
 <ul>
-<li>Kullanıcının mevcut konumunu belirlemek,</li>
-<li>Kullanıcının konumunu harita üzerinde göstermek,</li>
+<li>Kullanıcının mevcut konumunu harita üzerinde göstermek,</li>
+<li>“Konuma Göre Rota Oluştur” özelliğinde yürüme (10 km) veya araç (50 km) mesafesindeki gezilecek yerleri bulmak ve en yakından uzağa sıralamak,</li>
 <li>Gezilecek yerlere olan uzaklığı hesaplamak,</li>
-<li>Seçilen gezi noktalarını kullanıcının konumuna göre sıralamak,</li>
-<li>Gezi rotası oluşturmak,</li>
-<li>Yol tarifi ve navigasyon hizmeti sağlamak.</li>
+<li>Gezi rotası oluşturmak, yol tarifi ve navigasyon hizmeti sağlamak.</li>
 </ul>
-<p>Konum izni verilmemesi durumunda uygulamanın konum gerektirmeyen bölümleri kullanılmaya devam edilebilir.</p>
-<p>ROTA 81, kullanıcının sürekli konum takibini yapmak amacıyla arka planda konum bilgisi toplamaz.</p>
+<p>Yakındaki yerlerin bulunması ve mesafe hesapları cihaz üzerinde yapılır; konum bilgisi ROTA 81 tarafından herhangi bir sunucuya gönderilmez ve saklanmaz.</p>
+<p>Konum izni verilmemesi durumunda uygulamanın konum gerektirmeyen bölümleri kullanılmaya devam edilebilir. ROTA 81, arka planda sürekli konum takibi yapmaz.</p>
 
 <h2>2. Google Maps ve Navigasyon Hizmetleri</h2>
 <p>ROTA 81 içerisinde harita görüntüleme ve navigasyon özelliklerinin sağlanması amacıyla Google Maps Platform ve Google Play Hizmetleri kullanılabilir.</p>
-<p>Kullanıcı bir gezilecek yer için yol tarifi almak veya oluşturduğu rotayı başlatmak istediğinde kullanıcının mevcut konumu, seçilen hedef noktanın koordinatları ve seçilen ara durakların koordinatları Google Maps hizmetlerine aktarılabilir.</p>
+<p>Kullanıcı bir gezilecek yer için yol tarifi almak veya oluşturduğu rotayı başlatmak istediğinde kullanıcının mevcut konumu, seçilen hedef noktanın ve ara durakların bilgileri Google Maps hizmetlerine aktarılabilir.</p>
 <p>Google tarafından işlenen veriler Google’ın kendi gizlilik politikası ve hizmet şartlarına tabidir. ROTA 81, Google Maps tarafından gerçekleştirilen veri işlemlerini kontrol etmez.</p>
 
-<h2>3. Navigasyon ve Konum Bilgilerinin Doğruluğu</h2>
+<h2>3. İl Şarkıları</h2>
+<p>İllere özgü şarkılar uygulamanın içinde yer almaz; bir il ilk kez açıldığında GitHub (GitHub, Inc.) sunucularından indirilir ve sonraki kullanımlarda internetsiz çalınabilmesi için cihazda saklanır.</p>
+<p>İndirme sırasında GitHub, her internet bağlantısında olduğu gibi IP adresi gibi standart bağlantı bilgilerini görebilir. ROTA 81 bu indirmelere herhangi bir kişisel bilgi eklemez. GitHub’ın veri işlemleri kendi gizlilik politikasına tabidir.</p>
+<p>Kullanıcının kendi cihazından seçtiği şarkılar yalnızca cihazda kullanılır, herhangi bir yere yüklenmez.</p>
+
+<h2>4. Yer Görselleri</h2>
+<p>Gezilecek yerlere ait bazı görseller Wikipedia, Wikidata ve Wikimedia Commons hizmetlerinden yüklenir. Bu sırada bu hizmetlere yalnızca aranan yerin adı gönderilir.</p>
+
+<h2>5. Beğeniler ve Konum Hatası Bildirimleri</h2>
+<p>Kullanıcılar gezilecek yerleri ve yöresel yemekleri beğenebilir ya da bir yerin konumunun hatalı olduğunu bildirebilir. Bu işlemlerde Google Firebase (Cloud Firestore) üzerinde yalnızca ilgili yere ait bilgiler (yer adı, il, ilçe, koordinatlar) ve toplam beğeni / bildirim sayısı saklanır.</p>
+<p>Bu kayıtlarda kullanıcının adı, e-posta adresi, konumu veya cihazını tanımlayan bir bilgi tutulmaz. Aynı yer için tekrar oy veya bildirim gönderilmesini önlemek amacıyla yapılan seçim yalnızca cihazda saklanır.</p>
+
+<h2>6. Sorun Bildirme ve İletişim</h2>
+<p>Uygulamadaki “Sorun Bildir” bölümü, kullanıcının cihazındaki e-posta uygulamasını açar. Kullanıcı e-postayı göndermeyi seçerse, e-posta adresi ve yazdığı mesaj bize ulaşır ve yalnızca bildirimi yanıtlamak ve uygulamayı geliştirmek için kullanılır.</p>
+
+<h2>7. Uygulama Değerlendirmesi</h2>
+<p>ROTA 81, belirli sayıda açılıştan sonra kullanıcıdan uygulamayı değerlendirmesini isteyebilir. Değerlendirme Google Play’in kendi uygulama içi değerlendirme penceresi veya Google Play sayfası üzerinden yapılır; verilen puan ve yorum doğrudan Google Play’e iletilir ve ROTA 81 tarafından görülmez veya saklanmaz.</p>
+<p>Bu soru için uygulamanın kaç kez açıldığı ve değerlendirme isteğinin daha önce gösterilip gösterilmediği yalnızca cihazda tutulur.</p>
+
+<h2>8. Navigasyon ve Konum Bilgilerinin Doğruluğu</h2>
 <p>ROTA 81 içerisinde gösterilen konum, mesafe, güzergâh ve navigasyon bilgileri seyahat planlamasına yardımcı olmak amacıyla sunulur.</p>
 <p>GPS sinyali, internet bağlantısı, cihaz konumu, harita sağlayıcısı verileri, yol çalışmaları, trafik düzenlemeleri, mevsimsel koşullar veya üçüncü taraf verileri nedeniyle gösterilen konum veya güzergâhlarda farklılıklar oluşabilir.</p>
-<p>Kullanıcılar seyahat sırasında trafik levhalarına, resmî yol yönlendirmelerine, yol ve hava koşullarına ve yetkili makamların uyarılarına öncelik vermelidir.</p>
-<p>Uygulamada gösterilen bir güzergâhın araç veya yaya geçişine her zaman uygun olduğu garanti edilmez.</p>
+<p>Kullanıcılar seyahat sırasında trafik levhalarına, resmî yol yönlendirmelerine, yol ve hava koşullarına ve yetkili makamların uyarılarına öncelik vermelidir. Uygulamada gösterilen bir güzergâhın araç veya yaya geçişine her zaman uygun olduğu garanti edilmez.</p>
 
-<h2>4. Cihazda Saklanan Veriler</h2>
+<h2>9. Cihazda Saklanan Veriler</h2>
+<p>Aşağıdaki bilgiler yalnızca kullanıcının cihazında saklanır ve ROTA 81 sunucularına gönderilmez:</p>
 <ul>
-<li>Favorilere eklenen gezilecek yerler,</li>
-<li>Son oluşturulan gezi rotası,</li>
-<li>Seçilen gezi noktaları,</li>
-<li>Dil tercihi,</li>
-<li>Tema tercihi,</li>
-<li>Ses tercihleri,</li>
+<li>Favorilere eklenen iller ve gezilecek yerler,</li>
+<li>Son oluşturulan gezi rotası ve seçilen gezi noktaları,</li>
+<li>İndirilen il şarkıları ve kullanıcının seçtiği şarkılar,</li>
+<li>Dil, tema ve ses tercihleri,</li>
+<li>Verilen beğeniler ve gönderilen konum bildirimlerinin kaydı,</li>
+<li>Uygulamanın açılış sayısı ve değerlendirme isteğinin durumu,</li>
 <li>Kullanım koşullarının kabul durumu.</li>
 </ul>
+<p>Uygulama silindiğinde bu bilgiler de cihazdan silinir.</p>
 
-<h2>5. Kişisel Verilerin Satılması</h2>
-<p>ROTA 81 kullanıcıların kişisel bilgilerini üçüncü taraflara satmaz veya kiralamaz. Kullanıcı verileri reklam şirketlerine kişisel veri satışı amacıyla aktarılmaz.</p>
+<h2>10. Kişisel Verilerin Satılması</h2>
+<p>ROTA 81 kullanıcıların kişisel bilgilerini üçüncü taraflara satmaz veya kiralamaz. Uygulamada reklam bulunmaz ve kullanıcı verileri reklam amacıyla kullanılmaz.</p>
 
-<h2>6. Üçüncü Taraf Hizmetleri</h2>
-<ul><li>Google Maps Platform</li><li>Google Play Hizmetleri</li></ul>
+<h2>11. Üçüncü Taraf Hizmetleri</h2>
+<ul>
+<li>Google Maps Platform – harita ve yol tarifi</li>
+<li>Google Play Hizmetleri ve Google Play uygulama içi değerlendirme</li>
+<li>Google Firebase (Cloud Firestore) – beğeni ve konum hatası bildirimleri</li>
+<li>GitHub – il şarkılarının indirilmesi</li>
+<li>Wikipedia / Wikidata / Wikimedia Commons – yer görselleri</li>
+</ul>
 <p>Bu hizmetlerin veri işleme yöntemleri kendi gizlilik politikalarına tabidir.</p>
 
-<h2>7. İnternet Kullanımı</h2>
-<p>Haritaların yüklenmesi, yol tariflerinin oluşturulması veya çevrimiçi özelliklerin kullanılması için internet bağlantısı gerekebilir. Mobil internet kullanılması durumunda operatörünüz tarafından veri kullanım ücretleri uygulanabilir.</p>
+<h2>12. İnternet Kullanımı</h2>
+<p>Haritaların yüklenmesi, yol tariflerinin oluşturulması, il şarkılarının ilk kez indirilmesi, yer görsellerinin yüklenmesi ve diğer çevrimiçi özellikler için internet bağlantısı gerekebilir. Mobil internet kullanılması durumunda operatörünüz tarafından veri kullanım ücretleri uygulanabilir.</p>
 
-<h2>8. Uygulama İzinleri</h2>
+<h2>13. Uygulama İzinleri</h2>
 <h3>Konum İzni</h3>
-<p>Mevcut konumu belirlemek, gezilecek yerlere olan mesafeyi hesaplamak, harita üzerinde konumu göstermek ve rota oluşturmak için kullanılabilir.</p>
+<p>Mevcut konumu harita üzerinde göstermek, yakındaki gezilecek yerleri bulmak, mesafeleri hesaplamak ve rota oluşturmak için kullanılır.</p>
 <h3>İnternet Erişimi</h3>
-<p>Harita, navigasyon ve internet üzerinden sağlanan diğer hizmetlere erişmek için kullanılır.</p>
+<p>Harita, navigasyon, il şarkıları, yer görselleri ve internet üzerinden sağlanan diğer hizmetlere erişmek için kullanılır.</p>
 
-<h2>9. Çocukların Gizliliği</h2>
+<h2>14. Çocukların Gizliliği</h2>
 <p>ROTA 81 genel kullanıma yönelik bir seyahat ve gezi rehberi uygulamasıdır. Uygulama çocuklardan bilerek kişisel bilgi toplamayı amaçlamaz.</p>
 
-<h2>10. Veri Güvenliği</h2>
+<h2>15. Veri Güvenliği</h2>
 <p>Kullanıcı bilgilerinin korunması için makul teknik ve idari güvenlik önlemleri uygulanır. Bununla birlikte hiçbir elektronik aktarım veya depolama yönteminin tamamen güvenli olduğu garanti edilemez.</p>
 
-<h2>11. Gizlilik Politikasındaki Değişiklikler</h2>
-<p>ROTA 81 uygulamasına yeni özellikler eklenmesi veya kullanılan hizmetlerin değişmesi halinde bu Gizlilik Politikası güncellenebilir.</p>
+<h2>16. Gizlilik Politikasındaki Değişiklikler</h2>
+<p>ROTA 81 uygulamasına yeni özellikler eklenmesi veya kullanılan hizmetlerin değişmesi halinde bu Gizlilik Politikası güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır.</p>
 
-<h2>12. İletişim</h2>
+<h2>17. İletişim</h2>
 <p><strong>Uygulama:</strong> ROTA 81<br>
 <strong>Geliştirici:</strong> Nirvana Ajans<br>
 <strong>E-posta:</strong> <a href="mailto:nirvanaajanssa@gmail.com">nirvanaajanssa@gmail.com</a></p>
