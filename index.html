@@ -14,7 +14,9 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 </head>
 <body><main><section>
 <h1>ROTA 81 – Gizlilik Politikası</h1>
-<p class="muted"><strong>Son Güncelleme:</strong> 26 Aralık 2026</p>
+<p class="muted"><strong>Son Güncelleme:</strong> 31 Aralık 2026</p>
+
+<p>Bu metindeki hava durumu, gezilen yerler haritası ve yakınınızdaki yeri sorma özellikleri, uygulamanın 1.0.20’den sonraki sürümüyle gelir. 1.0.20 ve önceki sürümlerde bu özellikler yoktur.</p>
 
 <p>ROTA 81, Türkiye’deki illeri, ilçeleri, gezilecek yerleri ve seyahat noktalarını keşfetmeye, favori yerleri kaydetmeye, gezi rotaları oluşturmaya, yakındaki yerleri bulmaya ve harita üzerinden yol tarifi almaya yardımcı olan bir seyahat rehberi uygulamasıdır.</p>
 
@@ -28,10 +30,12 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 <li>“Konuma Göre Rota Oluştur” özelliğinde yürüme (10 km) veya araç (50 km) mesafesindeki gezilecek yerleri bulmak,</li>
 <li>Seçtiğiniz yerleri yakından uzağa sıralamak ve uzaklıklarını hesaplamak (Gezi Rehberi dâhil),</li>
 <li>Rota oluşturmak ve yol tarifi başlatmak,</li>
-<li>10’dan fazla duraklı bir turda, durağa yaklaştığınızda haber vermek.</li>
+<li>10’dan fazla duraklı bir turda, durağa yaklaştığınızda haber vermek,</li>
+<li>Uygulamayı açtığınızda gezilecek bir yerin yakınındaysanız, o yeri gezdiklerinize eklemek isteyip istemediğinizi sormak.</li>
 </ul>
 <h3>Konumunuz nereye gider?</h3>
 <p>Yakındaki yerleri bulma, sıralama ve mesafe hesapları telefonunuzda yapılır. Konumunuz ROTA 81’in sunucularına gönderilmez, konum geçmişiniz tutulmaz. Yol tarifi veya rota başlattığınızda konumunuz Google Haritalar’a aktarılabilir (2. bölüm).</p>
+<p>Yakınınızdaki yeri sorma özelliği yalnızca daha önce konum izni verdiyseniz ve uygulama ekrandayken çalışır, ayrıca izin istemez. Karşılaştırma telefonunuzda yapılır; aynı yer en çok günde bir kez sorulur.</p>
 <h3>Tur sırasında arka planda konum</h3>
 <p>10’dan fazla duraklı bir turu siz başlatırsanız ve bildirim izni verirseniz, uygulama ekranda değilken veya kapalıyken de konumunuz izlenir. Amacı, durağa yaklaştığınızı size bildirmektir. Bu süre boyunca telefonunuzda “ROTA 81 turun sürüyor” bildirimi görünür. Turu bitirdiğinizde ya da tüm duraklar tamamlandığında izleme durur. Turu bitirmeyi unutursanız, 16 saat boyunca hiçbir durak tamamlanmadığında kendiliğinden durur. Tur başlatmadığınız sürece uygulama arka planda konumunuzu izlemez.</p>
 <h3>İzni geri alma</h3>
@@ -47,9 +51,11 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 <p>İndirme sırasında GitHub, her internet bağlantısında olduğu gibi IP adresi gibi standart bağlantı bilgilerini görebilir. ROTA 81 bu indirmelere herhangi bir kişisel bilgi eklemez. GitHub’ın veri işlemleri kendi gizlilik politikasına tabidir.</p>
 <p>Kullanıcının kendi cihazından seçtiği şarkılar yalnızca cihazda kullanılır, herhangi bir yere yüklenmez.</p>
 
-<h2>4. Yer Fotoğrafları</h2>
+<h2>4. Yer Fotoğrafları ve Hava Durumu</h2>
 <p>Gezilecek yerlerin fotoğrafları Wikipedia, Wikidata ve Wikimedia Commons hizmetlerinden, az sayıda fotoğraf da wsrv.nl resim hizmeti üzerinden yüklenir. Bu hizmetlere aranan yerin adı, ilçesi ve ili veya istenen fotoğrafın adresi gönderilir; konumunuz gönderilmez. Hizmetler, her internet bağlantısında olduğu gibi IP adresinizi görebilir.</p>
 <p>Bir yer için telefonunuzdan seçtiğiniz fotoğraf yalnızca telefonunuzda kalır.</p>
+
+<p>Bir yerin hava durumuna baktığınızda, yalnızca o yerin koordinatları Cloudflare üzerinde çalışan ROTA 81 hava durumu hizmetine gönderilir; sizin konumunuz gönderilmez. Tahminler MET Norway (Norveç Meteoroloji Kurumu) verisidir ve bu kuruma telefonunuzdan değil, hava durumu hizmetimizden bağlanılır. Cloudflare, her internet bağlantısında olduğu gibi IP adresinizi görebilir.</p>
 
 <h2>5. Beğeniler ve Konum Hatası Bildirimleri</h2>
 <p>Kullanıcılar gezilecek yerleri ve yöresel yemekleri beğenebilir ya da bir yerin konumunun hatalı olduğunu bildirebilir. Bu işlemlerde Google Firebase (Cloud Firestore) üzerinde yalnızca ilgili yere ait bilgiler (yer adı, il, ilçe, koordinatlar) ve toplam beğeni / bildirim sayısı saklanır.</p>
@@ -71,8 +77,9 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 <p>Aşağıdaki bilgiler telefonunuzda saklanır ve ROTA 81 sunucularına gönderilmez:</p>
 <ul>
 <li>Profil bölümüne yazdığınız ad ve seçtiğiniz profil fotoğrafı,</li>
-<li>Favorileriniz ve gezdiğiniz iller,</li>
+<li>Favorileriniz, gezdiğiniz iller ve gezdiğiniz yerler,</li>
 <li>Son oluşturulan rota, seçilen duraklar ve süren turun durumu,</li>
+<li>Yakınınızdaki yer için size en son ne zaman sorulduğu,</li>
 <li>İndirilen şarkılar, anlatımlar ve resimler ile telefonunuzdan seçtiğiniz şarkı ve fotoğraflar,</li>
 <li>Dil, tema ve ses tercihleri,</li>
 <li>Verdiğiniz beğeniler ve gönderdiğiniz konum bildirimlerinin kaydı,</li>
@@ -90,12 +97,13 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 <li>Google Firebase (Cloud Firestore) – beğeni ve konum hatası bildirimleri</li>
 <li>GitHub – şarkıların, sesli anlatımların ve resimlerin indirilmesi, bu sayfanın yayınlanması</li>
 <li>Wikipedia / Wikidata / Wikimedia Commons ve wsrv.nl – yer fotoğrafları</li>
+<li>Cloudflare – hava durumu hizmetinin çalıştığı sunucu; hava verisinin kaynağı MET Norway</li>
 </ul>
-<p>Bir rotayı paylaşırsanız, durakların listesi seçtiğiniz uygulama üzerinden gönderilir. Paylaşılan bağlantı, uygulama yüklü olmayan telefonlarda nirvanaajans.com sayfasını açar. Konumunuz paylaşılmaz.</p>
+<p>Bir rotayı paylaşırsanız, durakların listesi seçtiğiniz uygulama üzerinden gönderilir. Paylaşılan bağlantı, uygulama yüklü olmayan telefonlarda rota81.tr sayfasını (1.0.20 ve önceki sürümlerde nirvanaajans.com sayfasını) açar. Konumunuz paylaşılmaz.</p>
 <p>Bu hizmetlerin veri işleme yöntemleri kendi gizlilik politikalarına tabidir.</p>
 
 <h2>12. İnternet Kullanımı</h2>
-<p>Haritaların yüklenmesi, yol tariflerinin oluşturulması, şarkıların, sesli anlatımların ve resimlerin ilk kez indirilmesi, yer fotoğraflarının yüklenmesi ve diğer çevrimiçi özellikler için internet bağlantısı gerekebilir. Mobil internet kullanılması durumunda operatörünüz tarafından veri kullanım ücretleri uygulanabilir.</p>
+<p>Haritaların yüklenmesi, yol tariflerinin oluşturulması, şarkıların, sesli anlatımların ve resimlerin ilk kez indirilmesi, yer fotoğraflarının ve hava durumunun yüklenmesi ve diğer çevrimiçi özellikler için internet bağlantısı gerekebilir. Mobil internet kullanılması durumunda operatörünüz tarafından veri kullanım ücretleri uygulanabilir.</p>
 
 <h2>13. Uygulama İzinleri</h2>
 <h3>Konum İzni</h3>
@@ -117,7 +125,7 @@ h1,h2{color:#e0a928} h3{color:#f3c64d} a{color:#ffd45a}
 <h3>Hangi veri, neden ve hangi hukuki sebeple işlenir?</h3>
 <ul>
 <li><strong>Konum:</strong> istediğiniz harita, rota ve tur özelliklerini çalıştırmak için; bu hizmetin sunulması için gerekli olması (KVKK m. 5/2-c). Konum yalnızca telefon izni verirseniz okunur.</li>
-<li><strong>IP adresi gibi bağlantı bilgileri:</strong> harita, ses, resim ve beğeni hizmetlerine bağlanırken bu hizmetlerin sağlayıcıları tarafından otomatik olarak görülür; içeriğin size ulaştırılması için gerekli olması (KVKK m. 5/2-c).</li>
+<li><strong>IP adresi gibi bağlantı bilgileri:</strong> harita, ses, resim, hava durumu ve beğeni hizmetlerine bağlanırken bu hizmetlerin sağlayıcıları tarafından otomatik olarak görülür; içeriğin size ulaştırılması için gerekli olması (KVKK m. 5/2-c).</li>
 <li><strong>E-posta adresiniz ve mesajınız:</strong> bize yazarsanız, bildiriminizi yanıtlamak ve sorunu gidermek için; temel haklarınıza zarar vermemek kaydıyla meşru menfaatimiz (KVKK m. 5/2-f).</li>
 </ul>
 <h3>Veriler nasıl toplanır ve kimlere aktarılır?</h3>
